@@ -3,7 +3,8 @@ Martin Ruiz
 
 # Members
 <p>Ugur Berat Yilmaz</p>
-<p>TBA</p>
+<p>Annnnnnnnnnnnnnoooooooooooooo Gomez</p>
+<p>Sam I am</p>
 
 # Roles
 <p>feat_PersonalInfo</p>
