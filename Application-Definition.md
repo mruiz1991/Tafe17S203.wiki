@@ -1,1 +1,1 @@
-Welcome to the Tafe17S203 wiki!
+Open Project Community (OPC) is an open source community founded by the TAFECorp  which raised a project called Personal_Organizer. The application is a finance tool used to manage personal/business finances.
