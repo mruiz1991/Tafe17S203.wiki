@@ -4,7 +4,7 @@ Martin Ruiz
 # Members
 <p>Ugur Berat Yilmaz</p>
 <p>Anno Gomes</p>
-<p>Sam I am</p>
+<p>Sam </p>
 
 # Roles
 <p>feat_PersonalInfo - <b>Martin</b></p>
