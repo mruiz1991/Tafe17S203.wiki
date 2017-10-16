@@ -1,7 +1,7 @@
-# Team Leader
-Martin Ruiz
+
 
 # Members
+<p>Martin Ruiz - Group Leader</p>
 <p>Ugur Berat Yilmaz</p>
 <p>Anno Gomes</p>
 <p>Sam </p>
